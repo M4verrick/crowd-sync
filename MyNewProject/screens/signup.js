@@ -15,7 +15,7 @@ const SignUpScreen = () => {
     }
 
     try {
-      const response = await axios.post('REMOVED/signup', { // Replace 'localhost' with your IP address
+      const response = await axios.post('REMOVED/signup', { 
         username,
         password,
       });
