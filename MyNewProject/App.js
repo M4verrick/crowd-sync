@@ -10,7 +10,7 @@ import registerNNPushToken from "native-notify";
 const Stack = createStackNavigator();
 
 export default function App() {
-  registerNNPushToken(23299, "REMOVED");
+  registerNNPushToken(23302, "REMOVED");
   return (
     <NavigationContainer>
       <Stack.Navigator initialRouteName="Login">
