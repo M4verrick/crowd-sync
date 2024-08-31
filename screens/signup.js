@@ -15,7 +15,7 @@ const SignUpScreen = () => {
     }
 
     try {
-      const response = await axios.post('REMOVED/signup', { 
+      const response = await axios.post('http://192.168.68.103:8081/signup', { 
         username,
         password,
       });
