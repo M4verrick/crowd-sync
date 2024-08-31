@@ -17,7 +17,7 @@ const LoginScreen = ({ navigation }) => {
 
   const handleLogin = async () => {
     try {
-      const response = await axios.post('REMOVED/login', {  // Replace 'localhost' with your IP address
+      const response = await axios.post('REMOVED/login', {  
         username,
         password,
       });
