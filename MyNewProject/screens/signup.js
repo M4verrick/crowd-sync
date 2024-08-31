@@ -13,7 +13,7 @@ const SignUpScreen = () => {
       setMessage('Passwords do not match');
       return;
     }
-
+              //change ip below
     try {
       const response = await axios.post('REMOVED/signup', { 
         username,
