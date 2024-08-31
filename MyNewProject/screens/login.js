@@ -15,25 +15,25 @@ const LoginScreen = ({ navigation }) => {
   const [username, setUsername] = useState("");
   const [password, setPassword] = useState("");
   const [message, setMessage] = useState("");
-  
-  const { setUser } = useContext(UserContext);  // Use the context to set the user
+
+  const { setUser } = useContext(UserContext); // Use the context to set the user
 
   const handleLogin = async () => {
     try {
-      const response = await axios.post('REMOVED/login', {  
+      const response = await axios.post("REMOVED/login", {
         username,
         password,
       });
-      
+
       if (response.status === 200) {
-        setMessage('Login Successful');
-        setUser({ username });  // Store the username in context
-        navigation.navigate('Home');
+        setMessage("Login Successful");
+        setUser({ username }); // Store the username in context
+        navigation.navigate("Home");
       } else {
-        setMessage('Invalid credentials');
+        setMessage("Invalid credentials");
       }
     } catch (error) {
-      setMessage('Error Logging In');
+      setMessage("Error Logging In");
     }
   };
 
@@ -81,7 +81,8 @@ const LoginScreen = ({ navigation }) => {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: "#f8f8f8",
+    backgroundColor: "#1e1e1e",
+    justifyContent: "center",
   },
   innerContainer: {
     flex: 1,
@@ -92,30 +93,30 @@ const styles = StyleSheet.create({
   title: {
     fontSize: 32,
     fontWeight: "bold",
-    color: "#333",
+    color: "#fff",
     marginBottom: 8,
   },
   subtitle: {
     fontSize: 16,
-    color: "#666",
+    color: "#888",
     marginBottom: 32,
   },
   input: {
     width: "100%",
     height: 48,
-    backgroundColor: "#fff",
-    borderColor: "#ddd",
+    backgroundColor: "#444",
+    borderColor: "#666",
     borderWidth: 1,
     borderRadius: 8,
     marginBottom: 16,
     paddingHorizontal: 16,
     fontSize: 16,
-    color: "#333",
+    color: "#fff",
   },
   button: {
     width: "100%",
     height: 48,
-    backgroundColor: "#1E90FF",
+    backgroundColor: "#ff4500",
     borderRadius: 8,
     justifyContent: "center",
     alignItems: "center",
@@ -136,11 +137,11 @@ const styles = StyleSheet.create({
     marginTop: 32,
   },
   signupText: {
-    color: "#666",
+    color: "#888",
     fontSize: 16,
   },
   signupLink: {
-    color: "#1E90FF",
+    color: "#ff4500",
     fontSize: 16,
     fontWeight: "bold",
   },
